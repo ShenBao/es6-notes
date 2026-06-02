@@ -133,6 +133,9 @@ ES Next 学习笔记
 1. [Math.sumPrecise](%2FES2026%20(ES17)%2F02.%20Math.sumPrecise.md)
 1. [Uint8Array to、from Base64](%2FES2026%20(ES17)%2F03.%20Uint8Array%20to%E3%80%81from%20Base64.md)
 1. [Iterator Sequencing](%2FES2026%20(ES17)%2F04.%20Iterator%20Sequencing.md)
+1. [Array.fromAsync](%2FES2026%20(ES17)%2F05.%20Array.fromAsync.md)
+1. [JSON.parse source text access](%2FES2026%20(ES17)%2F06.%20JSON.parse%20source%20text%20access.md)
+1. [Upsert](%2FES2026%20(ES17)%2F07.%20Upsert.md)
 
 ## [Intl API](%2FIntl%20API%2FREADME.md)
 
