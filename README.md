@@ -137,6 +137,17 @@ ES Next 学习笔记
 1. [JSON.parse source text access](%2FES2026%20(ES17)%2F06.%20JSON.parse%20source%20text%20access.md)
 1. [Upsert](%2FES2026%20(ES17)%2F07.%20Upsert.md)
 
+## [ES2027](%2FES2027%2FREADME.md)
+
+1. [Dynamic Code Brand Checks](%2FES2027%2F01.%20Dynamic%20Code%20Brand%20Checks.md)
+1. [Iterator Chunking](%2FES2027%2F02.%20Iterator%20Chunking.md)
+1. [Iterator Includes](%2FES2027%2F03.%20Iterator%20Includes.md)
+1. [Iterator Join](%2FES2027%2F04.%20Iterator%20Join.md)
+1. [Explicit Resource Management](%2FES2027%2F05.%20Explicit%20Resource%20Management.md)
+1. [Atomics.pause](%2FES2027%2F06.%20Atomics.pause.md)
+1. [Joint Iteration](%2FES2027%2F07.%20Joint%20Iteration.md)
+1. [Temporal](%2FES2027%2F08.%20Temporal.md)
+
 ## [Intl API](%2FIntl%20API%2FREADME.md)
 
 1. [Intl API](%2FIntl%20API%2F01.%20Intl%20API.md)
